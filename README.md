@@ -4,23 +4,6 @@ This solution reads portfolio definitions from `portfolios.csv`, streams stock
 prices from `prices.csv`, and writes the enriched stream to
 `portfolio_prices.csv`.
 
-Run it from the project directory:
-
-```bash
-python3 portfolio_simulator.py
-```
-
-Optional paths can be supplied explicitly:
-
-```bash
-python3 portfolio_simulator.py --portfolios portfolios.csv --prices prices.csv --output portfolio_prices.csv
-```
-
-Run the tests with the standard library:
-
-```bash
-python3 -m unittest -v
-```
 
 ## Approach
 
